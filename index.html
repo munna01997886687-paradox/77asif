@@ -5,15 +5,94 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>project</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-<link rel="stylesheet" href="style.css">
- 
+ <style>
+    body {
+      background: radial-gradient(circle at top, #2a145f, #0a0517);
+    }
+    @media screen {
+        
+    }
+  </style>
 </head>
-<body>
-    <header>
+<body class="text-white min-h-screen">
+    <header class="md:flex justify-between items-center px-14 py-5">
+         <h2 class="text-xl font-bold">TechWave</h2>
+        <div>
+            <nav class="">
+                <ul class="flex m-0 18 space-x-6 text-sm text-gray-300">
+                    <li class="nav-item"><a href="">About</a></li>
+                    <li class="nav-item"><a href="">Episodes</a></li>
+                    <li class="nav-item"><a href="">Host</a></li>
+                
+                </ul>
+            </nav>
+        </div>
+        <div><button class="px-5 py-2 rounded-full bg-gradient-to-r from-pink-500 to-yellow-400 text-sm">Subscribe</button></div>
 
     </header>
     <main>
+<section class="flex items-center justify-center h-[calc(100vh-80px)] bg-no-repeat bg-center bg-cover"
+    style="background-image: url(./assets/hero-bg.png);">
+        <div class="text-center ">
 
+            <div class="relative w-40 h-40 mx-auto rounded-full bg-cover bg-center flex items-center justify-center"
+        style="background-image: url(./assets/hero-circle.png);">
+                
+                <img src="./assets/microphone.png" alt="Mic" class="w-15">
+            </div>
+
+            <h1 class="text-4xl font-bold mt-6">TechWave</h1>
+            <p class="text-gray-300 text-sm max-w-md mx-auto mt-3">
+                Your daily dose of tech insights, productivity hacks,
+                and personal growth
+            </p>
+
+            <div class="mt-6 space-x-4">
+                <button class="px-6 py-2 rounded-full bg-gradient-to-r from-pink-500 to-yellow-400 text-sm">Listen on Spotify</button>
+                <button class="px-6 py-2 rounded-full border border-gray-500">Subscribe</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="py-20 px-4 bg-gradient-to-b from-[#1b0636] to-[#0b0218] text-white">
+    <div class="max-w-5xl mx-auto text-center">
+
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">
+        About The Podcast
+      </h2>
+
+      <p class="text-gray-300 max-w-3xl mx-auto text-sm md:text-base leading-relaxed">
+        There are many variations of passages of Lorem Ipsum available, but the majority
+        have suffered alteration in some form, by injected humour, or randomised words
+        which don't look even slightly believable.
+      </p>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mt-14">
+
+        <div>
+          <h3 class="text-3xl font-bold text-green-400">150K+</h3>
+          <p class="text-gray-400 text-sm mt-1">Monthly Listeners</p>
+        </div>
+
+        <div>
+          <h3 class="text-3xl font-bold text-green-400">200+</h3>
+          <p class="text-gray-400 text-sm mt-1">Episodes Published</p>
+        </div>
+
+        <div>
+          <h3 class="text-3xl font-bold text-green-400">4.9</h3>
+          <p class="text-gray-400 text-sm mt-1">Average Rating</p>
+        </div>
+
+        <div>
+          <h3 class="text-3xl font-bold text-green-400">50+</h3>
+          <p class="text-gray-400 text-sm mt-1">Industry Experts</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
     </main>
     <footer></footer>
 </body>
